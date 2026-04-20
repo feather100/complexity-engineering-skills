@@ -1,0 +1,28 @@
+MIT License for methodology and pipeline code
+
+CC BY-NC-SA 4.0 for skill content (skills/ directory)
+
+---
+
+The RIA-TV++ pipeline methodology and tooling are released under the MIT License.
+
+The distilled skill content in the skills/ directory is released under 
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International 
+(CC BY-NC-SA 4.0).
+
+You are free to:
+- Share — copy and redistribute the material in any medium or format
+- Adapt — remix, transform, and build upon the material
+
+Under the following terms:
+- Attribution — You must give appropriate credit
+- NonCommercial — You may not use the material for commercial purposes
+- ShareAlike — If you remix or transform, you must distribute under the same license
+
+The original book content is NOT included in this repository and remains 
+the exclusive property of the original authors. This repository contains 
+only abstracted methodology frameworks and does not reproduce any 
+verbatim text from the source books.
+
+For the full license text, see:
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode

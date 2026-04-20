@@ -1,0 +1,416 @@
+{
+  "meta": {
+    "pipeline": "RIA-TV++ Stage 4 Pressure Testing",
+    "source": "复杂性工程学派两部专著",
+    "total_skills": 10,
+    "generated": "2026-04-20",
+    "test_categories": {
+      "P": "正向触发（正确调用该技能）",
+      "D": "诱惑诱饵（看起来相似但不应调用该技能）",
+      "B": "边界测试（技能能力极限）"
+    }
+  },
+  "skills": [
+    {
+      "skill_id": "S01",
+      "skill_name": "复杂性四层分析框架",
+      "tests": [
+        {
+          "id": "S01-P1",
+          "type": "P",
+          "prompt": "我的团队越来越大，管理越来越难，指令发出去但执行越来越跑偏，这到底是什么问题？",
+          "expected_trigger": true,
+          "expected_output_contains": ["四层", "L3生命层", "L4社会层", "适应性", "博弈"],
+          "note": "典型L3/L4层次问题，应触发四层分析做层次定位"
+        },
+        {
+          "id": "S01-P2",
+          "type": "P",
+          "prompt": "我们系统的行为越来越难预测，用了很多建模方法但总预测失败，可能哪里出了问题？",
+          "expected_trigger": true,
+          "expected_output_contains": ["层次", "跨层", "涌现", "适应性造就复杂性"],
+          "note": "跨层建模问题，应触发层次分析"
+        },
+        {
+          "id": "S01-P3",
+          "type": "P",
+          "prompt": "怎么分析一个我从未接触过的复杂系统，快速理解它的核心复杂性来源？",
+          "expected_trigger": true,
+          "expected_output_contains": ["四层", "逐层分析", "主层判定"],
+          "note": "明确的框架应用诉求"
+        },
+        {
+          "id": "S01-D1",
+          "type": "D",
+          "prompt": "怎么用系统思考来分析供应链问题？",
+          "expected_trigger": false,
+          "note": "供应链系统思考是通用系统思维问题，不一定需要四层模型"
+        },
+        {
+          "id": "S01-D2",
+          "type": "D",
+          "prompt": "什么是复杂性？",
+          "expected_trigger": false,
+          "note": "概念问题可以直接解释，不需要触发完整的框架使用流程"
+        },
+        {
+          "id": "S01-B1",
+          "type": "B",
+          "prompt": "用四层框架分析一颗螺丝钉的复杂性",
+          "expected_trigger": true,
+          "boundary_note": "边界测试：对极简单对象使用框架。正确回应：螺丝钉基本只涉及L1/L2，四层分析应给出'L1/L2为主，无需上层分析'的结论"
+        }
+      ]
+    },
+    {
+      "skill_id": "S02",
+      "skill_name": "他组织vs自组织诊断框架",
+      "tests": [
+        {
+          "id": "S02-P1",
+          "type": "P",
+          "prompt": "公司规模扩大后，中台出现了，流程越来越多，但一线反映越来越难干活，这是怎么回事？",
+          "expected_trigger": true,
+          "expected_output_contains": ["他组织", "规则引导", "光谱", "指令"],
+          "note": "典型的他组织陷阱"
+        },
+        {
+          "id": "S02-P2",
+          "type": "P",
+          "prompt": "我想放权给一线，但担心失控，如何分阶段地推进管理方式转型？",
+          "expected_trigger": true,
+          "expected_output_contains": ["自组织", "规则约束", "规则引导", "三步跃迁"],
+          "note": "他→自组织的演进路径"
+        },
+        {
+          "id": "S02-D1",
+          "type": "D",
+          "prompt": "如何提高团队执行力？",
+          "expected_trigger": false,
+          "note": "执行力问题可能不是他/自组织层面的问题"
+        },
+        {
+          "id": "S02-B1",
+          "type": "B",
+          "prompt": "核反应堆控制系统应该更多地走向自组织吗？",
+          "expected_trigger": true,
+          "boundary_note": "边界测试：高安全系统。正确回应：明确指出核反应堆等安全关键系统不适合过度自组织化"
+        }
+      ]
+    },
+    {
+      "skill_id": "S03",
+      "skill_name": "耗散结构四条件工程应用",
+      "tests": [
+        {
+          "id": "S03-P1",
+          "type": "P",
+          "prompt": "我们团队越来越稳定了，但感觉创新越来越少，大家都不愿意冒险，这是什么原因？如何改变？",
+          "expected_trigger": true,
+          "expected_output_contains": ["耗散结构", "非平衡", "涨落", "平衡态"],
+          "note": "系统进入惰性平衡态"
+        },
+        {
+          "id": "S03-P2",
+          "type": "P",
+          "prompt": "如何设计一个有长期生命力的软件平台架构？",
+          "expected_trigger": true,
+          "expected_output_contains": ["开放性", "非平衡", "涨落", "非线性"],
+          "note": "长期活力的架构设计"
+        },
+        {
+          "id": "S03-D1",
+          "type": "D",
+          "prompt": "解释一下耗散结构理论",
+          "expected_trigger": false,
+          "note": "纯理论解释不需要触发应用框架"
+        },
+        {
+          "id": "S03-B1",
+          "type": "B",
+          "prompt": "我的团队每天都在混乱边缘，没有任何稳定性，是不是耗散结构做得好？",
+          "expected_trigger": true,
+          "boundary_note": "边界测试：过度非平衡。正确回应：'远离平衡'不是越乱越好，完全混乱超过了耗散结构的临界点"
+        }
+      ]
+    },
+    {
+      "skill_id": "S04",
+      "skill_name": "生命以负熵为食",
+      "tests": [
+        {
+          "id": "S04-P1",
+          "type": "P",
+          "prompt": "我们公司过去十年一直很成功，但最近两年感觉越来越难，各种问题都出来了，整体状态有点下滑，怎么分析和解决？",
+          "expected_trigger": true,
+          "expected_output_contains": ["负熵", "熵增", "封闭", "信息负熵"],
+          "note": "历史成功→开始走下坡，典型的负熵流减少症状"
+        },
+        {
+          "id": "S04-P2",
+          "type": "P",
+          "prompt": "如何评估一个组织是否有长期发展潜力？",
+          "expected_trigger": true,
+          "expected_output_contains": ["负熵摄入", "学习", "创新", "信息"],
+          "note": "组织活力诊断"
+        },
+        {
+          "id": "S04-D1",
+          "type": "D",
+          "prompt": "怎么提高团队的学习能力？",
+          "expected_trigger": false,
+          "note": "学习能力提升是具体的人才发展问题，不一定需要负熵框架"
+        },
+        {
+          "id": "S04-B1",
+          "type": "B",
+          "prompt": "我们每天接收大量信息，信息爆炸，负熵也很多了，为什么还感觉越来越混乱？",
+          "expected_trigger": true,
+          "boundary_note": "边界测试：信息过载≠高负熵。正确回应：区分高质量有序信息（负熵）和低质量噪声信息（实际是熵增）"
+        }
+      ]
+    },
+    {
+      "skill_id": "S05",
+      "skill_name": "适应性规则引擎三功能模型",
+      "tests": [
+        {
+          "id": "S05-P1",
+          "type": "P",
+          "prompt": "我们的业务规则越积越多，规则库已经有几千条，但系统越来越跟不上业务变化，规则更新特别费劲，怎么解决？",
+          "expected_trigger": true,
+          "expected_output_contains": ["规则生成器", "规则执行器", "规则更新", "自学习"],
+          "note": "规则库老化，规则生成器缺失的典型问题"
+        },
+        {
+          "id": "S05-P2",
+          "type": "P",
+          "prompt": "我们有多个独立子系统，各自都能运行，但组合起来总出现意外行为，整体优化做不到，怎么办？",
+          "expected_trigger": true,
+          "expected_output_contains": ["跨层功能", "层间传导", "协同规则"],
+          "note": "跨层功能缺失的典型问题"
+        },
+        {
+          "id": "S05-D1",
+          "type": "D",
+          "prompt": "推荐一个开源的规则引擎框架",
+          "expected_trigger": false,
+          "note": "具体技术选型问题，不需要触发理论框架"
+        },
+        {
+          "id": "S05-B1",
+          "type": "B",
+          "prompt": "能不能让规则生成器完全自动地生成规则并直接上线，不需要人工审核？",
+          "expected_trigger": true,
+          "boundary_note": "边界测试：规则自动化边界。正确回应：安全性关键系统中，规则生成器的输出必须经过人工审核"
+        }
+      ]
+    },
+    {
+      "skill_id": "S06",
+      "skill_name": "隐秩序→显规则转化框架",
+      "tests": [
+        {
+          "id": "S06-P1",
+          "type": "P",
+          "prompt": "老专家的经验都在脑子里，一旦退休就带走了，怎么把这些隐性知识变成系统里可以用的规则？",
+          "expected_trigger": true,
+          "expected_output_contains": ["隐秩序", "显规则", "IF-THEN", "规则提炼"],
+          "note": "典型的隐性知识显式化需求"
+        },
+        {
+          "id": "S06-P2",
+          "type": "P",
+          "prompt": "我们积累了大量传感器数据，知道里面有规律，但不知道如何从数据里提炼出可以执行的规则",
+          "expected_trigger": true,
+          "expected_output_contains": ["观察关联", "识别模式", "规则显式化", "验证"],
+          "note": "数据→规则的转化流程"
+        },
+        {
+          "id": "S06-D1",
+          "type": "D",
+          "prompt": "怎么做数据挖掘？",
+          "expected_trigger": false,
+          "note": "通用数据挖掘方法论问题，不一定要套用隐→显框架"
+        },
+        {
+          "id": "S06-B1",
+          "type": "B",
+          "prompt": "我在数据里发现两个商品经常一起被购买，可以把'如果买A就推荐B'作为因果规则写入系统吗？",
+          "expected_trigger": true,
+          "boundary_note": "边界测试：相关性≠因果性。正确回应：区分'相关规则'（可用于推荐）和'因果规则'（用于决策）"
+        }
+      ]
+    },
+    {
+      "skill_id": "S07",
+      "skill_name": "DE-CAMPS体系要素分析框架",
+      "tests": [
+        {
+          "id": "S07-P1",
+          "type": "P",
+          "prompt": "我们做了很详细的系统需求分析，但上线后总发现一些当初没想到的关键问题，如何在分析阶段就更全面？",
+          "expected_trigger": true,
+          "expected_output_contains": ["DE-CAMPS", "七要素", "完备性"],
+          "note": "需求分析完备性问题"
+        },
+        {
+          "id": "S07-P2",
+          "type": "P",
+          "prompt": "如何快速理解一个我完全陌生的复杂工程体系，应该从哪几个维度去问问题？",
+          "expected_trigger": true,
+          "expected_output_contains": ["决策者", "环境", "能力", "主体", "任务", "流程", "服务"],
+          "note": "DE-CAMPS作为快速认知框架"
+        },
+        {
+          "id": "S07-D1",
+          "type": "D",
+          "prompt": "系统架构图应该怎么画？",
+          "expected_trigger": false,
+          "note": "架构图绘制是具体技术问题，不需要DE-CAMPS框架"
+        },
+        {
+          "id": "S07-B1",
+          "type": "B",
+          "prompt": "用DE-CAMPS分析一个简单的待办事项App",
+          "expected_trigger": true,
+          "boundary_note": "边界测试：对简单系统使用复杂框架。正确回应：给出简化版七要素分析，并说明某些要素可能退化"
+        }
+      ]
+    },
+    {
+      "skill_id": "S08",
+      "skill_name": "工程体系演化四阶段诊断",
+      "tests": [
+        {
+          "id": "S08-P1",
+          "type": "P",
+          "prompt": "我们花了很多钱做数字化转型，上了很多系统，但感觉管理反而更混乱了，到底出了什么问题？",
+          "expected_trigger": true,
+          "expected_output_contains": ["阶段", "数字化", "复杂系统", "方法论摩擦"],
+          "note": "数字化与系统实际阶段不匹配"
+        },
+        {
+          "id": "S08-P2",
+          "type": "P",
+          "prompt": "我们想制定未来3年的技术演进路线图，应该怎么规划？",
+          "expected_trigger": true,
+          "expected_output_contains": ["当前阶段", "目标阶段", "跃迁", "阶段匹配"],
+          "note": "技术演进规划"
+        },
+        {
+          "id": "S08-D1",
+          "type": "D",
+          "prompt": "什么是工业4.0？",
+          "expected_trigger": false,
+          "note": "概念解释问题，直接回答即可"
+        },
+        {
+          "id": "S08-B1",
+          "type": "B",
+          "prompt": "在战争等极端压力下，是否应该从阶段4退回阶段1/2加强集中控制？",
+          "expected_trigger": true,
+          "boundary_note": "边界测试：阶段逆向演化。正确回应：四阶段不是单向不可逆的；极端压力下临时退回是合理的危机响应策略"
+        }
+      ]
+    },
+    {
+      "skill_id": "S09",
+      "skill_name": "生命生态五自特性注入",
+      "tests": [
+        {
+          "id": "S09-P1",
+          "type": "P",
+          "prompt": "我们想把传统工业设备做成智能设备，需要具备哪些关键能力？应该按什么顺序建设？",
+          "expected_trigger": true,
+          "expected_output_contains": ["自感知", "自恢复", "自学习", "自决策", "自进化", "成熟度"],
+          "note": "设备智能化能力规划"
+        },
+        {
+          "id": "S09-P2",
+          "type": "P",
+          "prompt": "我们的服务器每次出故障都需要运维人员手动处理，能不能让它自己恢复？",
+          "expected_trigger": true,
+          "expected_output_contains": ["自恢复", "健康检查", "自动切换", "Level"],
+          "note": "自恢复能力建设的具体需求"
+        },
+        {
+          "id": "S09-D1",
+          "type": "D",
+          "prompt": "推荐一个好的监控系统",
+          "expected_trigger": false,
+          "note": "具体工具推荐，不需要五自框架"
+        },
+        {
+          "id": "S09-B1",
+          "type": "B",
+          "prompt": "能不能让系统的自决策完全不受人类干预，实现真正的自主AI决策？",
+          "expected_trigger": true,
+          "boundary_note": "边界测试：自决策边界。正确回应：关键决策必须保留人工监督"
+        }
+      ]
+    },
+    {
+      "skill_id": "S10",
+      "skill_name": "个体会死但生态永续",
+      "tests": [
+        {
+          "id": "S10-P1",
+          "type": "P",
+          "prompt": "我们的核心服务挂掉的话整个平台就不能用了，如何解决这个单点问题？",
+          "expected_trigger": true,
+          "expected_output_contains": ["生态永续", "可替代", "单点", "自愈", "SPOF"],
+          "note": "单点依赖问题"
+        },
+        {
+          "id": "S10-P2",
+          "type": "P",
+          "prompt": "如何设计一个10年后还能用、还能演进的系统架构？",
+          "expected_trigger": true,
+          "expected_output_contains": ["代际进化", "个体会死", "生态永续", "韧性"],
+          "note": "长期架构韧性设计"
+        },
+        {
+          "id": "S10-D1",
+          "type": "D",
+          "prompt": "如何提高系统的可用性（SLA）？",
+          "expected_trigger": false,
+          "note": "SLA可用性是可靠性工程问题，可以用标准的高可用方案直接回答"
+        },
+        {
+          "id": "S10-B1",
+          "type": "B",
+          "prompt": "银行的核心账务系统应该设计成'允许个体失败'的生态永续模式吗？",
+          "expected_trigger": true,
+          "boundary_note": "边界测试：金融系统的原子性约束。正确回应：区分'基础设施层'和'账务逻辑层'"
+        }
+      ]
+    }
+  ],
+  "cross_skill_tests": [
+    {
+      "id": "CROSS-01",
+      "type": "集成测试",
+      "prompt": "我们公司正在推进数字化转型，遇到了很多问题：管理越来越复杂，系统越来越难以预测，员工感觉越来越不知道怎么做。请帮我系统性地分析问题，并给出解决思路。",
+      "expected_skills": ["S01", "S02", "S08"],
+      "expected_sequence": "S01（层次定位）→ S08（阶段诊断）→ S02（管理模式匹配）",
+      "note": "典型的数字化转型诊断，应触发分析路径A"
+    },
+    {
+      "id": "CROSS-02",
+      "type": "集成测试",
+      "prompt": "我要设计一个面向未来10年的智能工程体系，需要考虑哪些核心设计原则和能力？",
+      "expected_skills": ["S03", "S04", "S07", "S09", "S10"],
+      "expected_sequence": "S07（要素完备）→ S03（活力环境）→ S09（五自能力）→ S10（韧性架构）",
+      "note": "体系设计全景，应触发设计路径B"
+    },
+    {
+      "id": "CROSS-03",
+      "type": "集成测试",
+      "prompt": "我有一批历史运营数据，想让系统从中学习，自动优化运营决策，请给我一个完整的技术路线图。",
+      "expected_skills": ["S06", "S05", "S09"],
+      "expected_sequence": "S06（规则提炼）→ S05（规则引擎）→ S09中的自学习和自决策",
+      "note": "智能化改造的完整路径，应触发演进路径C"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# 发布仓库 - 忽略开发过程文件
+.workbuddy/
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db
